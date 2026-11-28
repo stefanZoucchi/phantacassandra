@@ -1,23 +1,24 @@
 letto corriere: giornata ?, 14 squadre (3s)
-letto sky: giornata ?, 16 squadre (3s)
+letto sky: giornata ?, 14 squadre (3s)
 letto fantacalcio: giornata 13, 20 squadre (4s)
-letto eurosport: giornata ?, 0 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (3s)
-letto tmw: giornata 13, 20 squadre (8s)
-letto gazzetta: giornata 13, 16 squadre (10s)
-letto goal: giornata 13, 20 squadre (13s)
-letto spm: giornata 13, 14 squadre (60s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto tmw: giornata 13, 20 squadre (9s)
+letto gazzetta: giornata 13, 14 squadre (10s)
+letto goal: giornata 13, 20 squadre (15s)
+letto eurosport: giornata 13, 16 squadre (56s)
+letto spm: giornata 13, 12 squadre (69s)
 errore lega: nessuna partita Lega utilizzabile
-Siti letti in 96s
+Siti letti in 99s
 - Lega Serie A: nessuna partita Lega utilizzabile
-+ Sky Sport: 15 squadre
-+ Gazzetta: 16 squadre
++ Sky Sport: 13 squadre
++ Gazzetta: 14 squadre
 + Corriere dello Sport: 14 squadre
   TuttoMercatoWeb: nomi non abbinati (1): Juventus:Conceio
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
-- Eurosport: le partite non corrispondono alla 13ª giornata
+  Eurosport: nomi non abbinati (3): Genoa:Ostigard, Genoa:Baldanzi, Sassuolo:Walukewicz
++ Eurosport: 16 squadre
   Goal.com: nomi non abbinati (1): Sassuolo:Walukewicz
 + Goal.com: 20 squadre
-+ SportMediaset: 14 squadre
-OK: 13ª giornata, 9 fonti, 6 formazioni ufficiali, 324 indisponibili. Salvato 28/11/2026 17:47.
++ SportMediaset: 12 squadre
+OK: 13ª giornata, 9 fonti, 8 formazioni ufficiali, 323 indisponibili. Salvato 28/11/2026 20:03.
