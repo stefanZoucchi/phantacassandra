@@ -19,8 +19,10 @@ const PLAN = [
   { key: "tmw", hub: "https://www.tuttomercatoweb.com/probabili-formazioni/", link: /tuttomercatoweb\.com\/probabili-formazioni\/probabili-formazioni-serie-a-ultime-\d+a-giornata[^"#?\s]*/, fn: X.lineFormat },
   { key: "sosfanta", url: "https://www.sosfanta.com/lista-formazioni/probabili-formazioni-serie-a/", fn: X.sosfanta },
   { key: "eurosport", hub: "https://www.eurosport.it/calcio/serie-a/", summary: /eurosport\.it\/calcio\/serie-a\/[^"#?\s]*probabili-formazioni-\d+a-giornata[^"#?\s]*story\.shtml/, multi: /eurosport\.it\/calcio\/serie-a\/[^"#?\s]*-probabili-formazioni-statistiche[^"#?\s]*story\.shtml/, fn: X.lineFormat },
-  // formazioni ufficiali dalla Lega Serie A (una pagina per partita)
-  { key: "lega", legaHub: "https://www.legaseriea.it/it/serie-a", link: /legaseriea\.it\/(?:it\/)?serie-a\/match\/[0-9a-f]{32}\/[a-z0-9-]+-vs-[a-z0-9-]+/, fn: X.lega },
+  // Lega Serie A (formazioni ufficiali, una pagina per partita): DISATTIVATA perché inaffidabile e lenta.
+  // Le ufficiali arrivano da Fantacalcio.it; lo storico giocatori si aggiorna da solo con il giro notturno (storico.yml).
+  // Per riattivarla basta togliere "//" davanti alla riga qui sotto.
+  // { key: "lega", legaHub: "https://www.legaseriea.it/it/serie-a", link: /legaseriea\.it\/(?:it\/)?serie-a\/match\/[0-9a-f]{32}\/[a-z0-9-]+-vs-[a-z0-9-]+/, fn: X.lega },
   { key: "goal", hub: ["https://www.goal.com/it/notizie", ...[2, 3, 4, 5].map(n => "https://www.goal.com/it/notizie/" + n)], link: /goal\.com\/it\/(?:liste|notizie)\/probabili-formazioni-serie-a-giornata-\d+[^"#?\s]*/, fn: X.lineFormat },
   // SportMediaset: hub con tab per partita (?match=idCasa:idTrasferta) — chiave "spm" come nel frontend
   { key: "spm", hub: "https://www.sportmediaset.mediaset.it/probabili-formazioni/serie-a/", multi: /sportmediaset\.mediaset\.it\/probabili-formazioni\/serie-a\/\?match=[0-9%A-Fa-f:]+/, fn: X.sportmediaset },
