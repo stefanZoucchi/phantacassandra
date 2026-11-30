@@ -1,22 +1,23 @@
 letto corriere: giornata ?, 4 squadre (4s)
-letto sky: giornata ?, 4 squadre (4s)
-letto fantacalcio: giornata 13, 20 squadre (5s)
-letto eurosport: giornata ?, 0 squadre (2s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto gazzetta: giornata 13, 4 squadre (8s)
-errore goal: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 1 | Goal.com I")
-letto tmw: giornata 13, 18 squadre (20s)
-errore lega: nessuna partita Lega utilizzabile
-letto spm: giornata 13, 4 squadre (97s)
-Siti letti in 105s
-- Lega Serie A: nessuna partita Lega utilizzabile
+letto sky: giornata ?, 4 squadre (7s)
+letto fantacalcio: giornata 13, 20 squadre (8s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (9s)
+letto gazzetta: giornata 13, 4 squadre (15s)
+errore lega: partite non trovate
+letto tmw: giornata 13, 16 squadre (25s)
+letto goal: giornata 13, 20 squadre (20s)
+letto spm: giornata 13, 4 squadre (90s)
+Siti letti in 104s
+- Lega Serie A: partite non trovate
 + Sky Sport: 4 squadre
 + Gazzetta: 4 squadre
 + Corriere dello Sport: 4 squadre
   TuttoMercatoWeb: nomi non abbinati (1): Roma:Malen (46' Castro) All.: Gasperini
-+ TuttoMercatoWeb: 18 squadre
++ TuttoMercatoWeb: 16 squadre
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 13ª giornata
-- Goal.com: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 1 | Goal.com I")
+  Goal.com: nomi non abbinati (1): Sassuolo:Walukewicz
++ Goal.com: 20 squadre
 + SportMediaset: 4 squadre
-OK: 13ª giornata, 9 fonti, 15 formazioni ufficiali, 305 indisponibili. Salvato 29/11/2026 23:10.
+OK: 13ª giornata, 9 fonti, 16 formazioni ufficiali, 263 indisponibili. Salvato 30/11/2026 10:18.
