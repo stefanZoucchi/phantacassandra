@@ -75,8 +75,9 @@ const fantacalcio = function () {
     const H = side(tIdx[0], tIdx[1]), A = side(tIdx[1], endIdx > 0 ? endIdx : L.length);
     if (H.xi.length !== 11 || A.xi.length !== 11) continue;
     matches.push({ home: H.name, away: A.name, when });
-    // formazione ufficiale: Fantacalcio.it mette tutti gli 11 titolari al 100%
-    for (const S of [H, A]) { teams[S.name] = { mod: S.mod, xi: S.xi, pct: S.pct, bench: S.bench, official: S.xi.every(n => S.pct[n] === 100) }; ball[S.name] = pairs; out[S.name] = outs; }
+    // formazione ufficiale: Fantacalcio.it mette gli 11 titolari al 100% (a volte uno resta al 95%: es. Doig in Sassuolo-Napoli).
+    // I pronostici arrivano al massimo al 90%, quindi 10 su 11 al 100% è un segnale sicuro (e build.js la accetta solo da 55' prima del via)
+    for (const S of [H, A]) { teams[S.name] = { mod: S.mod, xi: S.xi, pct: S.pct, bench: S.bench, official: S.xi.filter(n => S.pct[n] === 100).length >= 10 && S.xi.every(n => S.pct[n] >= 90) }; ball[S.name] = pairs; out[S.name] = outs; }
   }
   return { giornata: g ? +g[1] : null, matches, teams, ball, out, mixed: true, updated };
 };

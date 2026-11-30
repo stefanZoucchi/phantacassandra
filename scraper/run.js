@@ -21,7 +21,7 @@ const PLAN = [
   { key: "eurosport", hub: "https://www.eurosport.it/calcio/serie-a/", summary: /eurosport\.it\/calcio\/serie-a\/[^"#?\s]*probabili-formazioni-\d+a-giornata[^"#?\s]*story\.shtml/, multi: /eurosport\.it\/calcio\/serie-a\/[^"#?\s]*-probabili-formazioni-statistiche[^"#?\s]*story\.shtml/, fn: X.lineFormat },
   // formazioni ufficiali dalla Lega Serie A (una pagina per partita)
   { key: "lega", legaHub: "https://www.legaseriea.it/it/serie-a", link: /legaseriea\.it\/(?:it\/)?serie-a\/match\/[0-9a-f]{32}\/[a-z0-9-]+-vs-[a-z0-9-]+/, fn: X.lega },
-  { key: "goal", hub: "https://www.goal.com/it/notizie", link: /goal\.com\/it\/(?:liste|notizie)\/probabili-formazioni-serie-a-giornata-\d+[^"#?\s]*/, fn: X.lineFormat },
+  { key: "goal", hub: ["https://www.goal.com/it/notizie", ...[2, 3, 4, 5].map(n => "https://www.goal.com/it/notizie/" + n)], link: /goal\.com\/it\/(?:liste|notizie)\/probabili-formazioni-serie-a-giornata-\d+[^"#?\s]*/, fn: X.lineFormat },
   // SportMediaset: hub con tab per partita (?match=idCasa:idTrasferta) — chiave "spm" come nel frontend
   { key: "spm", hub: "https://www.sportmediaset.mediaset.it/probabili-formazioni/serie-a/", multi: /sportmediaset\.mediaset\.it\/probabili-formazioni\/serie-a\/\?match=[0-9%A-Fa-f:]+/, fn: X.sportmediaset },
 ];
@@ -118,6 +118,7 @@ async function readLega(page, s) {
             }
           }
         } catch (e) {}
+        if (!r || !Object.keys(r.teams || {}).length) r = { teams: {}, why: `senza squadre (${(await p.title().catch(() => "")).slice(0, 30)})` };
         return r;
       };
       const r = await Promise.race([
@@ -126,7 +127,7 @@ async function readLega(page, s) {
       ]);
       return r && r.teams ? r : { teams: {} };
     } catch (e) {
-      return { teams: {} };
+      return { teams: {}, why: String(e.message).slice(0, 30) };
     } finally {
       await p.close().catch(() => {});
     }
@@ -140,7 +141,10 @@ async function readLega(page, s) {
 
   const res = { teams: {} };
   for (const r of results) Object.assign(res.teams, r.teams || {});
-  if (!Object.keys(res.teams).length) throw new Error("nessuna partita Lega utilizzabile");
+  if (!Object.keys(res.teams).length) {
+    const why = {}; for (const r of results) { const k = r.why || "?"; why[k] = (why[k] || 0) + 1; }
+    throw new Error(`nessuna partita Lega utilizzabile (${urls.length} link: ${Object.entries(why).map(([k, n]) => `${n}× ${k}`).join(", ")})`);
+  }
   return { ...res, url: s.legaHub };
 }
 
@@ -175,7 +179,7 @@ async function readSource(page, s) {
     return { ...all, url: hubs[0] };
   }
   let found = await allLinks(page, s.link);
-  for (const h of hubs.slice(1)) { if (found.length) break; await open(page, h); found = await allLinks(page, s.link); }
+  for (const h of hubs.slice(1)) { if (found.length) break; try { await open(page, h); found = await allLinks(page, s.link); } catch (e) {} }
   if (!found.length && s.perMatch) return readPerMatch(page, s);
   if (!found.length) throw new Error(`articolo della giornata non trovato (ultima pagina: "${(await page.title().catch(() => "")).slice(0, 40)}")`);
   // l'articolo con il numero di giornata più alto

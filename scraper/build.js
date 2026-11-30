@@ -168,6 +168,9 @@ function build(raw, prev, mode = "automatico", log = console.log) {
       if (x.k !== sec) { sec = x.k; cur = homeT; }
       if (x.n === "-") { if (cur === homeT) cur = awayT; continue; } // colonna di casa vuota: da qui in poi è la trasferta
       const inT = !!matchName(x.n, ct, t), inO = !!matchName(x.n, co, o);
+      // un "in dubbio" è sempre uno di quelli in rosa: se non è di nessuna delle due squadre è un residuo della pagina
+      // (le squadre della partita dopo, il piè di pagina…) e non va attaccato a nessuno
+      if (x.k === "dubbio" && !inT && !inO) continue;
       if (inT !== inO) cur = inT ? t : o;
       if (cur === t) res.push(x);
     }
