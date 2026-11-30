@@ -1,15 +1,13 @@
 letto corriere: giornata ?, 4 squadre (4s)
-letto sky: giornata ?, 4 squadre (7s)
-letto fantacalcio: giornata 13, 20 squadre (8s)
-letto eurosport: giornata ?, 0 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (9s)
-letto gazzetta: giornata 13, 4 squadre (15s)
-errore lega: partite non trovate
-letto tmw: giornata 13, 16 squadre (25s)
-letto goal: giornata 13, 20 squadre (20s)
-letto spm: giornata 13, 4 squadre (90s)
+letto sky: giornata ?, 4 squadre (6s)
+letto fantacalcio: giornata 13, 20 squadre (7s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto gazzetta: giornata 13, 4 squadre (14s)
+letto tmw: giornata 13, 16 squadre (15s)
+letto eurosport: giornata ?, 0 squadre (13s)
+letto goal: giornata 13, 20 squadre (17s)
+letto spm: giornata 13, 4 squadre (95s)
 Siti letti in 104s
-- Lega Serie A: partite non trovate
 + Sky Sport: 4 squadre
 + Gazzetta: 4 squadre
 + Corriere dello Sport: 4 squadre
@@ -20,4 +18,4 @@ Siti letti in 104s
   Goal.com: nomi non abbinati (1): Sassuolo:Walukewicz
 + Goal.com: 20 squadre
 + SportMediaset: 4 squadre
-OK: 13ª giornata, 9 fonti, 16 formazioni ufficiali, 263 indisponibili. Salvato 30/11/2026 10:18.
+OK: 13ª giornata, 9 fonti, 16 formazioni ufficiali, 263 indisponibili. Salvato 30/11/2026 11:47.
