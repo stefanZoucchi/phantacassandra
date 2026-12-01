@@ -1,22 +1,21 @@
-letto corriere: giornata ?, 2 squadre (3s)
-letto sky: giornata ?, 2 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (3s)
-letto tmw: giornata 13, 16 squadre (8s)
-letto gazzetta: giornata 13, 2 squadre (10s)
-letto fantacalcio: giornata 13, 20 squadre (19s)
-letto goal: giornata 13, 20 squadre (14s)
-letto eurosport: giornata 13, 4 squadre (31s)
-letto spm: giornata 13, 0 squadre (99s)
-Siti letti in 107s
-+ Sky Sport: 2 squadre
-+ Gazzetta: 2 squadre
-+ Corriere dello Sport: 2 squadre
-  TuttoMercatoWeb: nomi non abbinati (1): Roma:Malen (46' Castro) All.: Gasperini
-+ TuttoMercatoWeb: 16 squadre
+letto fantacalcio: giornata 14, 20 squadre (7s)
+letto corriere: giornata ?, 0 squadre (9s)
+sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (8s)
+letto sky: giornata 13, 18 squadre (18s)
+letto gazzetta: giornata 13, 0 squadre (19s)
+letto tmw: giornata 13, 12 squadre (25s)
+letto goal: giornata 13, 20 squadre (24s)
+letto spm: giornata 13, 0 squadre (102s)
+Siti letti in 117s
+- Sky Sport: è ancora alla 13ª giornata
+- Gazzetta: è ancora alla 13ª giornata
+- Corriere dello Sport: le partite non corrispondono alla 14ª giornata
+- TuttoMercatoWeb: è ancora alla 13ª giornata
 + SOS Fanta: 20 squadre
-  Eurosport: nomi non abbinati (1): Lecce:Tiago Gabriel
-+ Eurosport: 4 squadre
-  Goal.com: nomi non abbinati (1): Sassuolo:Walukewicz
-+ Goal.com: 20 squadre
-- SportMediaset: nessuna squadra utilizzabile
-OK: 13ª giornata, 9 fonti, 20 formazioni ufficiali, 268 indisponibili. Salvato 30/11/2026 20:03.
+- Eurosport: le partite non corrispondono alla 14ª giornata
+- Goal.com: è ancora alla 13ª giornata
+- SportMediaset: è ancora alla 13ª giornata
+History: salvate stats giornata 13ª (9 fonti)
+OK: 14ª giornata, 2 fonti, 0 formazioni ufficiali, 83 indisponibili. Salvato 01/12/2026 11:47.
