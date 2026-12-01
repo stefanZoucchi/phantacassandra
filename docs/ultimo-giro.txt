@@ -1,14 +1,14 @@
 letto fantacalcio: giornata 14, 20 squadre (5s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto tmw: giornata 13, 12 squadre (9s)
 letto corriere: giornata ?, 0 squadre (10s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto gazzetta: giornata 13, 0 squadre (12s)
-letto tmw: giornata 13, 12 squadre (12s)
-letto eurosport: giornata ?, 0 squadre (7s)
-letto sky: giornata 13, 18 squadre (18s)
-letto sosfanta: giornata ?, 20 squadre (18s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto gazzetta: giornata 13, 0 squadre (15s)
+letto sky: giornata 13, 18 squadre (17s)
 errore goal: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
-letto spm: giornata 13, 0 squadre (101s)
-Siti letti in 113s
+letto spm: giornata 13, 0 squadre (99s)
+Siti letti in 109s
 - Sky Sport: è ancora alla 13ª giornata
 - Gazzetta: è ancora alla 13ª giornata
 - Corriere dello Sport: le partite non corrispondono alla 14ª giornata
@@ -17,4 +17,4 @@ Siti letti in 113s
 - Eurosport: le partite non corrispondono alla 14ª giornata
 - Goal.com: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
 - SportMediaset: è ancora alla 13ª giornata
-OK: 14ª giornata, 2 fonti, 0 formazioni ufficiali, 82 indisponibili. Salvato 01/12/2026 17:47.
+OK: 14ª giornata, 2 fonti, 0 formazioni ufficiali, 82 indisponibili. Salvato 01/12/2026 20:03.
