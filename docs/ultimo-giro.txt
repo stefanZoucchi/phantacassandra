@@ -1,21 +1,20 @@
 letto corriere: giornata ?, 8 squadre (3s)
-letto fantacalcio: giornata 14, 20 squadre (4s)
-letto eurosport: giornata ?, 0 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (6s)
-letto gazzetta: giornata 14, 20 squadre (10s)
+letto fantacalcio: giornata 14, 20 squadre (6s)
+letto sosfanta: giornata ?, 20 squadre (4s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto tmw: giornata 13, 12 squadre (20s)
-letto sky: giornata 13, 18 squadre (21s)
+letto gazzetta: giornata 14, 20 squadre (13s)
+letto sky: giornata 13, 18 squadre (18s)
 letto goal: giornata 14, 20 squadre (14s)
-letto spm: giornata 14, 16 squadre (53s)
-Siti letti in 63s
+letto tmw: giornata 13, 12 squadre (26s)
+letto eurosport: giornata 14, 20 squadre (56s)
+letto spm: giornata 14, 16 squadre (55s)
+Siti letti in 67s
 - Sky Sport: è ancora alla 13ª giornata
-  Gazzetta: nomi non abbinati (1): Udinese:Piotrowski
 + Gazzetta: 20 squadre
 + Corriere dello Sport: 8 squadre
 - TuttoMercatoWeb: è ancora alla 13ª giornata
 + SOS Fanta: 20 squadre
-- Eurosport: le partite non corrispondono alla 14ª giornata
++ Eurosport: 20 squadre
 + Goal.com: 20 squadre
 + SportMediaset: 16 squadre
-OK: 14ª giornata, 6 fonti, 0 formazioni ufficiali, 85 indisponibili. Salvato 03/12/2026 17:17.
+OK: 14ª giornata, 7 fonti, 0 formazioni ufficiali, 85 indisponibili. Salvato 03/12/2026 17:47.
