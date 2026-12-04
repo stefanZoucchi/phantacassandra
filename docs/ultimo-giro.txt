@@ -1,13 +1,13 @@
 letto corriere: giornata ?, 16 squadre (4s)
-letto sky: giornata ?, 20 squadre (7s)
-letto fantacalcio: giornata 14, 20 squadre (7s)
-letto sosfanta: giornata ?, 20 squadre (8s)
-letto gazzetta: giornata 14, 20 squadre (19s)
-letto goal: giornata 14, 20 squadre (17s)
-letto tmw: giornata 14, 20 squadre (31s)
-letto spm: giornata 14, 20 squadre (46s)
-letto eurosport: giornata 14, 20 squadre (72s)
-Siti letti in 79s
+letto sky: giornata ?, 20 squadre (6s)
+letto fantacalcio: giornata 14, 20 squadre (9s)
+letto sosfanta: giornata ?, 20 squadre (7s)
+letto gazzetta: giornata 14, 20 squadre (15s)
+letto tmw: giornata 14, 20 squadre (21s)
+letto goal: giornata 14, 20 squadre (32s)
+letto spm: giornata 14, 20 squadre (50s)
+letto eurosport: giornata 14, 20 squadre (77s)
+Siti letti in 84s
 + Sky Sport: 20 squadre
   Gazzetta: nomi non abbinati (1): Lecce:Tiago Gabriel
 + Gazzetta: 20 squadre
@@ -20,4 +20,4 @@ Siti letti in 79s
 + Goal.com: 20 squadre
   SportMediaset: nomi non abbinati (1): Lecce:Tiago Gabriel
 + SportMediaset: 20 squadre
-OK: 14ª giornata, 9 fonti, 0 formazioni ufficiali, 91 indisponibili. Salvato 04/12/2026 17:17.
+OK: 14ª giornata, 9 fonti, 0 formazioni ufficiali, 90 indisponibili. Salvato 04/12/2026 17:47.
