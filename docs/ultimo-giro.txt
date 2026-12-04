@@ -1,20 +1,20 @@
-letto corriere: giornata ?, 14 squadre (3s)
-letto fantacalcio: giornata 14, 20 squadre (5s)
+letto corriere: giornata ?, 16 squadre (3s)
+letto sky: giornata ?, 20 squadre (3s)
+letto fantacalcio: giornata 14, 20 squadre (4s)
 letto sosfanta: giornata ?, 20 squadre (4s)
-sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto gazzetta: giornata 14, 20 squadre (9s)
-letto sky: giornata 13, 18 squadre (16s)
-letto goal: giornata 14, 20 squadre (13s)
-letto tmw: giornata 13, 12 squadre (24s)
-letto eurosport: giornata 14, 20 squadre (57s)
-letto spm: giornata 14, 16 squadre (54s)
-Siti letti in 63s
-- Sky Sport: è ancora alla 13ª giornata
+letto gazzetta: giornata 14, 20 squadre (10s)
+letto tmw: giornata 13, 12 squadre (13s)
+letto goal: giornata 14, 20 squadre (9s)
+letto eurosport: giornata 14, 20 squadre (47s)
+letto spm: giornata 14, 16 squadre (51s)
+Siti letti in 58s
+  Sky Sport: nomi non abbinati (1): Cagliari:Kofler R.
++ Sky Sport: 20 squadre
 + Gazzetta: 20 squadre
-+ Corriere dello Sport: 14 squadre
++ Corriere dello Sport: 16 squadre
 - TuttoMercatoWeb: è ancora alla 13ª giornata
 + SOS Fanta: 20 squadre
 + Eurosport: 20 squadre
 + Goal.com: 20 squadre
 + SportMediaset: 16 squadre
-OK: 14ª giornata, 7 fonti, 0 formazioni ufficiali, 85 indisponibili. Salvato 03/12/2026 20:30.
+OK: 14ª giornata, 8 fonti, 0 formazioni ufficiali, 96 indisponibili. Salvato 04/12/2026 09:29.
