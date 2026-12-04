@@ -1,20 +1,19 @@
-letto corriere: giornata ?, 16 squadre (3s)
-letto sky: giornata ?, 20 squadre (3s)
-letto fantacalcio: giornata 14, 20 squadre (4s)
+letto corriere: giornata ?, 16 squadre (5s)
+letto sky: giornata ?, 20 squadre (8s)
+letto fantacalcio: giornata 14, 20 squadre (8s)
 letto eurosport: giornata ?, 0 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto gazzetta: giornata 14, 20 squadre (9s)
-letto tmw: giornata 13, 12 squadre (15s)
-letto goal: giornata 14, 20 squadre (11s)
-letto spm: giornata 14, 20 squadre (40s)
-Siti letti in 46s
-  Sky Sport: nomi non abbinati (1): Cagliari:Kofler R.
+letto sosfanta: giornata ?, 20 squadre (10s)
+letto gazzetta: giornata 14, 20 squadre (18s)
+letto tmw: giornata 14, 20 squadre (22s)
+letto goal: giornata 14, 20 squadre (16s)
+letto spm: giornata 14, 20 squadre (42s)
+Siti letti in 54s
 + Sky Sport: 20 squadre
 + Gazzetta: 20 squadre
 + Corriere dello Sport: 16 squadre
-- TuttoMercatoWeb: è ancora alla 13ª giornata
++ TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 14ª giornata
 + Goal.com: 20 squadre
 + SportMediaset: 20 squadre
-OK: 14ª giornata, 8 fonti, 0 formazioni ufficiali, 90 indisponibili. Salvato 04/12/2026 11:46.
+OK: 14ª giornata, 9 fonti, 0 formazioni ufficiali, 89 indisponibili. Salvato 04/12/2026 14:16.
