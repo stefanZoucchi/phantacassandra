@@ -1,21 +1,22 @@
+letto sky: giornata ?, 18 squadre (4s)
 letto corriere: giornata ?, 18 squadre (4s)
-letto sky: giornata ?, 18 squadre (5s)
-letto fantacalcio: giornata 14, 20 squadre (6s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto gazzetta: giornata 14, 18 squadre (16s)
-letto tmw: giornata 14, 20 squadre (20s)
-letto goal: giornata 14, 20 squadre (21s)
-letto spm: giornata 14, 18 squadre (54s)
-letto eurosport: giornata 14, 18 squadre (67s)
-Siti letti in 73s
+letto fantacalcio: giornata 14, 20 squadre (5s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (5s)
+letto gazzetta: giornata 14, 18 squadre (12s)
+letto tmw: giornata 14, 20 squadre (14s)
+letto goal: giornata 14, 20 squadre (13s)
+letto spm: giornata 14, 18 squadre (44s)
+Siti letti in 51s
 + Sky Sport: 18 squadre
 + Gazzetta: 18 squadre
-+ Corriere dello Sport: 18 squadre
+  Corriere dello Sport: nomi non abbinati (1): Monza:Akinsanmiro
++ Corriere dello Sport: 17 squadre
   TuttoMercatoWeb: nomi non abbinati (2): Monza:Akinsanmiro, Inter:Bisseck
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
-  Eurosport: nomi non abbinati (2): Monza:Akinsanmiro, Inter:Bisseck
-+ Eurosport: 18 squadre
+- Eurosport: le partite non corrispondono alla 14ª giornata
+  Goal.com: nomi non abbinati (2): Monza:Akinsanmiro, Milan:Gila
 + Goal.com: 20 squadre
 + SportMediaset: 18 squadre
-OK: 14ª giornata, 9 fonti, 2 formazioni ufficiali, 90 indisponibili. Salvato 05/12/2026 11:47.
+OK: 14ª giornata, 9 fonti, 4 formazioni ufficiali, 90 indisponibili. Salvato 05/12/2026 14:16.
