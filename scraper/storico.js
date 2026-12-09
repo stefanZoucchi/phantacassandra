@@ -22,6 +22,7 @@ const MATCH_RE = /gazzetta\.it\/calcio\/serie-a\/partita\/[a-z0-9-]+\/(\d+)\/?/;
 const MATCH_TIMEOUT = 45000, CONCURRENCY = 4, MAX_GIORNATE = 12;
 
 const LOG = [];
+let HREF = null; // storico in memoria, per salvarlo anche se il giro si interrompe
 const log = (...a) => { const s = a.join(" "); LOG.push(s); console.log(s); };
 
 // la Gazzetta a volte ricarica la pagina da sola (?refresh_ce) mentre la leggiamo: aspetto e riprovo
@@ -95,12 +96,14 @@ function nameMapper(cands, team) {
   // giro notturno programmato due volte (ora solare e legale): vale solo quello tra mezzanotte e le 3 italiane
   if (process.env.EVENT === "schedule") {
     const h = +new Intl.DateTimeFormat("it-IT", { timeZone: "Europe/Rome", hour: "2-digit", hour12: false }).format(new Date());
-    if (h >= 3) { console.log(`Ore ${h} a Roma: è il giro previsto per l'altra ora (legale/solare), saltato.`); return; }
+    // GitHub spesso parte in ritardo (anche di ore): accetto fino alle 6 di mattina
+    if (h >= 6 && h < 23) { console.log(`Ore ${h} a Roma: fuori dalla finestra notturna, giro saltato.`); return; }
   }
   const data = fs.existsSync(DATA) ? JSON.parse(fs.readFileSync(DATA, "utf8")) : null;
   if (!data || !data.giornata || !data.teams) { log("data.json mancante: niente storico"); return; }
-  const H = load();
-  if (process.env.EVENT === "schedule" && H.updated && Date.now() - new Date(H.updated).getTime() < 50 * 60000) { console.log("Storico aggiornato meno di un'ora fa: giro saltato."); return; }
+  const H = HREF = load();
+  // i due orari (solare/legale) possono cadere entrambi nella finestra: il secondo giro si salta se il primo è di poco prima
+  if (process.env.EVENT === "schedule" && H.updated && Date.now() - new Date(H.updated).getTime() < 3 * 3600000) { console.log("Storico aggiornato meno di 3 ore fa: giro saltato."); return; }
   H.giornate = H.giornate || []; H.players = H.players || {};
   H.matches = H.matches || {}; // giornata -> { idPartita: "Casa-Trasferta" }
   H.outs = H.outs || {};       // giornata -> squadra -> indisponibili pre-gara
@@ -200,6 +203,7 @@ function nameMapper(cands, team) {
       const sides = [r.home, r.away].map(tn => ({ tn, t: teamKeyFor(data.teams, tn), L: r.teams[tn] }));
       if (sides.some(s => !s.t || !s.L || s.L.xi.length !== 11)) { log(`  ${slug}: tabellino incompleto (${sides.map(s => `${s.tn}:${s.L?.xi?.length ?? 0}`).join(", ")})`); continue; }
       const unmatched = [];
+      try {
       for (const { t, L } of sides) {
         const T = data.teams[t];
         const outs = H.outs[g]?.[t] || [];
@@ -212,14 +216,21 @@ function nameMapper(cands, team) {
         [...L.xi].forEach(n => { if (mapN(n) === n && !cands.includes(n)) unmatched.push(n); });
         mergeMatch(H, g, t, P, outs);
       }
+      } catch (e) { log(`  ${slug}: non archiviata (${String(e.message).slice(0, 80)})`); continue; }
       done[id] = sides.map(s => s.t).join("-");
       n++; added++;
       log(`  + ${done[id]}${unmatched.length ? ` (titolari non in rosa: ${unmatched.join(", ")})` : ""}`);
     }
     log(`${g}ª giornata: ${n} partite archiviate (${Object.keys(done).length}/10 in totale)`);
+    if (n) save(H); // salvo giornata per giornata: se il giro si pianta dopo, quanto letto finora resta
   }
-  await browser.close();
+  await Promise.race([browser.close().catch(() => {}), new Promise(r => setTimeout(r, 15000))]);
   save(H);
   log(`Storico: ${added} partite nuove, ${Object.keys(H.players).length} giocatori, giornate ${H.giornate.join(",") || "nessuna"}`);
   fs.writeFileSync(LOGF, LOG.join("\n") + "\n");
-})().catch(e => { log("Storico non aggiornato: " + e.message); try { fs.writeFileSync(LOGF, LOG.join("\n") + "\n"); } catch (_) {} process.exit(1); });
+})().catch(e => {
+  log("Storico interrotto: " + e.message);
+  try { if (HREF) save(HREF); } catch (_) {} // le partite lette prima dell'errore restano archiviate
+  try { fs.writeFileSync(LOGF, LOG.join("\n") + "\n"); } catch (_) {}
+  process.exit(1);
+});
