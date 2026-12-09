@@ -6,7 +6,8 @@ name: Storico giocatori (tabellini Gazzetta)
 on:
   schedule:
     # 00:15 a Roma tutto l'anno: la prima riga vale con l'ora solare, la seconda con l'ora legale
-    # (scraper/storico.js salta quella che non cade dopo la mezzanotte italiana)
+    # (scraper/storico.js tiene il primo giro tra le 23 e le 6 italiane e salta il secondo).
+    # Se GitHub salta i giri notturni, il giro di aggiornamento formazioni (aggiorna.yml) avvia questo da solo.
     - cron: "15 23 * * *"
     - cron: "15 22 * * *"
   workflow_dispatch:
@@ -41,6 +42,8 @@ jobs:
           HIST_GIORNATE: ${{ github.event_name == 'workflow_dispatch' && inputs.giornate || '' }}
         run: node scraper/storico.js
       - name: Salva
+        # anche se la lettura è fallita: così ultimo-storico.txt dice cosa è successo e le partite già lette restano
+        if: always()
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "PhantaCassandra"

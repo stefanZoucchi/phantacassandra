@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # per riavviare lo storico se il giro notturno non è partito
 
 concurrency:
   group: aggiorna
@@ -59,3 +60,24 @@ jobs:
           git diff --cached --quiet || git commit -m "Aggiornamento formazioni $(TZ=Europe/Rome date '+%d/%m %H:%M')"
           git pull --rebase -q || true
           git push
+      - name: Riavvia lo storico se è fermo
+        # GitHub a volte non fa partire i giri programmati (ritardi, o workflow sospesi per inattività):
+        # se lo storico non si aggiorna da più di 26 ore lo avvio da qui, che parte ogni giorno anche da cron-job.org
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            let H = {}; try { H = JSON.parse(fs.readFileSync("docs/history-players.json", "utf8")); } catch (e) {}
+            const ore = H.updated ? (Date.now() - new Date(H.updated).getTime()) / 3600000 : 999;
+            if (ore < 26) { console.log(`Storico aggiornato ${ore.toFixed(1)} ore fa: ok`); process.exit(0); }
+            fetch(`https://api.github.com/repos/${process.env.REPO}/actions/workflows/storico.yml/dispatches`, {
+              method: "POST",
+              headers: { Authorization: `Bearer ${process.env.GH_TOKEN}`, Accept: "application/vnd.github+json" },
+              body: JSON.stringify({ ref: process.env.BRANCH || "main", inputs: { giornate: "" } }),
+            }).then(r => console.log(`Storico fermo da ${Math.round(ore)} ore: avviato (${r.status})`))
+              .catch(e => console.log("Storico fermo, ma non sono riuscito ad avviarlo: " + e.message));
+          '
