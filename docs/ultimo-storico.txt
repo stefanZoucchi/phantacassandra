@@ -1,3 +1,26 @@
-Giornate da controllare: 13
-13ª giornata: nessuna partita nuova
-Storico: 0 partite nuove, 599 giocatori, giornate 9,10,11,12
+Nome riabbinato: Matteo Papaccioli → Papaccioli
+Giornate da controllare: 13, 14, 15
+  + Cagliari-Milan
+  + Como-Juventus
+  + Frosinone-Parma
+  + Inter-Genoa
+  + Lecce-Atalanta
+  + Roma-Monza
+  + Sassuolo-Napoli
+  + Torino-Lazio
+  + Udinese-Fiorentina
+  + Venezia-Bologna
+13ª giornata: 10 partite archiviate (10/10 in totale)
+  + Bologna-Roma
+  + Fiorentina-Cagliari
+  + Frosinone-Inter
+  + Genoa-Torino
+  + Juventus-Udinese
+  + Lazio-Atalanta
+  + Milan-Parma
+  + Monza-Como
+  + Napoli-Lecce
+  + Venezia-Sassuolo
+14ª giornata: 10 partite archiviate (10/10 in totale)
+15ª giornata: nessuna partita nuova
+Storico: 20 partite nuove, 610 giocatori, giornate 9,10,11,12,13,14
