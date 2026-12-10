@@ -1,22 +1,22 @@
-letto corriere: giornata ?, 6 squadre (3s)
+letto corriere: giornata ?, 8 squadre (4s)
 letto fantacalcio: giornata 15, 20 squadre (7s)
 letto eurosport: giornata ?, 0 squadre (3s)
-letto sosfanta: giornata ?, 20 squadre (8s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto gazzetta: giornata 15, 20 squadre (18s)
-letto sky: giornata 14, 20 squadre (23s)
-letto tmw: giornata 14, 4 squadre (26s)
-letto goal: giornata 15, 20 squadre (18s)
-letto spm: giornata 14, 0 squadre (105s)
-Siti letti in 117s
+letto sosfanta: giornata ?, 20 squadre (10s)
+letto gazzetta: giornata 15, 20 squadre (17s)
+letto sky: giornata 14, 20 squadre (22s)
+letto goal: giornata 15, 20 squadre (17s)
+letto tmw: giornata 14, 4 squadre (30s)
+letto spm: giornata 15, 20 squadre (44s)
+Siti letti in 58s
 - Sky Sport: è ancora alla 14ª giornata
   Gazzetta: nomi non abbinati (1): Napoli:Neres
 + Gazzetta: 20 squadre
-+ Corriere dello Sport: 6 squadre
++ Corriere dello Sport: 8 squadre
 - TuttoMercatoWeb: è ancora alla 14ª giornata
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 15ª giornata
   Goal.com: nomi non abbinati (2): Roma:Wesley, Genoa:Ellertson
 + Goal.com: 20 squadre
-- SportMediaset: è ancora alla 14ª giornata
-OK: 15ª giornata, 5 fonti, 0 formazioni ufficiali, 88 indisponibili. Salvato 09/12/2026 20:03.
++ SportMediaset: 20 squadre
+OK: 15ª giornata, 6 fonti, 0 formazioni ufficiali, 90 indisponibili. Salvato 10/12/2026 11:46.
