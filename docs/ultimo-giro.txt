@@ -1,19 +1,17 @@
 letto corriere: giornata ?, 16 squadre (3s)
-letto sky: giornata ?, 20 squadre (4s)
-letto fantacalcio: giornata 15, 20 squadre (6s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto tmw: giornata 15, 20 squadre (10s)
-letto gazzetta: giornata 15, 20 squadre (12s)
-letto goal: giornata 15, 20 squadre (9s)
+letto fantacalcio: giornata 15, 20 squadre (5s)
+letto sky: giornata ?, 20 squadre (5s)
+letto gazzetta: giornata 15, 20 squadre (11s)
+letto goal: giornata 15, 20 squadre (12s)
+letto tmw: giornata 15, 20 squadre (19s)
+letto sosfanta: giornata ?, 20 squadre (18s)
 letto spm: giornata 15, 20 squadre (41s)
-letto eurosport: giornata 15, 20 squadre (67s)
-Siti letti in 71s
+letto eurosport: giornata 15, 20 squadre (68s)
+Siti letti in 74s
   Sky Sport: nomi non abbinati (1): Milan:Rabiot A.
 + Sky Sport: 20 squadre
 + Gazzetta: 20 squadre
-  Corriere dello Sport: nomi non abbinati (1): Inter:Thuram
 + Corriere dello Sport: 16 squadre
-  TuttoMercatoWeb: nomi non abbinati (1): Lazio:Belhayane
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
   Eurosport: nomi non abbinati (1): Genoa:Ellertson
@@ -21,4 +19,4 @@ Siti letti in 71s
   Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
 + SportMediaset: 20 squadre
-OK: 15ª giornata, 9 fonti, 0 formazioni ufficiali, 88 indisponibili. Salvato 11/12/2026 11:47.
+OK: 15ª giornata, 9 fonti, 0 formazioni ufficiali, 87 indisponibili. Salvato 11/12/2026 14:17.
