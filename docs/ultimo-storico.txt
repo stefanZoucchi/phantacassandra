@@ -1,3 +1,6 @@
 Giornate da controllare: 15
-15ª giornata: nessuna partita nuova
-Storico: 0 partite nuove, 610 giocatori, giornate 9,10,11,12,13,14
+  + Cagliari-Venezia
+  + Lecce-Sassuolo
+  + Udinese-Frosinone
+15ª giornata: 3 partite archiviate (3/10 in totale)
+Storico: 3 partite nuove, 610 giocatori, giornate 9,10,11,12,13,14,15
