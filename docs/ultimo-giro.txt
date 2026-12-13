@@ -1,25 +1,25 @@
 letto corriere: giornata ?, 18 squadre (4s)
-letto sky: giornata ?, 10 squadre (7s)
-letto fantacalcio: giornata 15, 20 squadre (7s)
-letto gazzetta: giornata 15, 10 squadre (16s)
-letto sosfanta: giornata ?, 20 squadre (20s)
-letto tmw: giornata 15, 14 squadre (27s)
-letto goal: giornata 15, 20 squadre (30s)
-letto eurosport: giornata 15, 12 squadre (54s)
-letto spm: giornata 15, 8 squadre (84s)
-Siti letti in 101s
-  Sky Sport: nomi non abbinati (3): Parma:Diego Carlos, Monza:Lucchesi L., Monza:Birindelli S.
-+ Sky Sport: 9 squadre
-+ Gazzetta: 10 squadre
+letto sky: giornata ?, 8 squadre (4s)
+letto fantacalcio: giornata 15, 20 squadre (5s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto gazzetta: giornata 15, 8 squadre (12s)
+letto tmw: giornata 15, 10 squadre (19s)
+letto goal: giornata 15, 20 squadre (15s)
+letto eurosport: giornata 15, 8 squadre (37s)
+letto spm: giornata 15, 6 squadre (86s)
+Siti letti in 95s
+  Sky Sport: nomi non abbinati (2): Monza:Lucchesi L., Monza:Birindelli S.
++ Sky Sport: 7 squadre
++ Gazzetta: 8 squadre
   Corriere dello Sport: nomi non abbinati (1): Parma:Diego Carlos
 + Corriere dello Sport: 16 squadre
   TuttoMercatoWeb: nomi non abbinati (1): Monza:Lucchesi
-+ TuttoMercatoWeb: 14 squadre
++ TuttoMercatoWeb: 10 squadre
 + SOS Fanta: 20 squadre
   Eurosport: nomi non abbinati (3): Parma:Diego Carlos, Genoa:Ellertson, Monza:Lucchesi
-+ Eurosport: 12 squadre
++ Eurosport: 8 squadre
   Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
   SportMediaset: nomi non abbinati (2): Monza:Lucchesi, Monza:Birindelli
-+ SportMediaset: 8 squadre
-OK: 15ª giornata, 9 fonti, 11 formazioni ufficiali, 91 indisponibili. Salvato 13/12/2026 14:17.
++ SportMediaset: 6 squadre
+OK: 15ª giornata, 9 fonti, 12 formazioni ufficiali, 90 indisponibili. Salvato 13/12/2026 17:17.
