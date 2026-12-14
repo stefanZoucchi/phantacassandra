@@ -1,6 +1,8 @@
 Giornate da controllare: 15
-  + Cagliari-Venezia
-  + Lecce-Sassuolo
-  + Udinese-Frosinone
-15ª giornata: 3 partite archiviate (3/10 in totale)
-Storico: 3 partite nuove, 610 giocatori, giornate 9,10,11,12,13,14,15
+  + Como-Bologna
+  + Inter-Torino
+  + Lazio-Roma
+  + Napoli-Milan
+  + Parma-Fiorentina
+15ª giornata: 5 partite archiviate (8/10 in totale)
+Storico: 5 partite nuove, 612 giocatori, giornate 9,10,11,12,13,14,15
