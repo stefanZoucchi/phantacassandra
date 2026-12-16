@@ -1,21 +1,20 @@
-letto fantacalcio: giornata 16, 20 squadre (5s)
-letto gazzetta: giornata 16, 20 squadre (8s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto corriere: giornata ?, 0 squadre (9s)
+letto corriere: giornata ?, 4 squadre (4s)
+letto fantacalcio: giornata 16, 20 squadre (8s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto tmw: giornata 15, 2 squadre (10s)
-letto eurosport: giornata ?, 0 squadre (3s)
-letto sky: giornata 15, 18 squadre (16s)
-letto goal: giornata 15, 20 squadre (18s)
-letto spm: giornata 16, 16 squadre (51s)
-Siti letti in 60s
+letto sosfanta: giornata ?, 20 squadre (11s)
+letto eurosport: giornata ?, 0 squadre (8s)
+letto gazzetta: giornata 16, 20 squadre (19s)
+letto sky: giornata 15, 18 squadre (20s)
+letto tmw: giornata 14, 4 squadre (29s)
+letto goal: giornata 15, 20 squadre (27s)
+letto spm: giornata 16, 16 squadre (57s)
+Siti letti in 73s
 - Sky Sport: è ancora alla 15ª giornata
-  Gazzetta: nomi non abbinati (1): Roma:Molina
 + Gazzetta: 20 squadre
-- Corriere dello Sport: le partite non corrispondono alla 16ª giornata
-- TuttoMercatoWeb: è ancora alla 15ª giornata
++ Corriere dello Sport: 4 squadre
+- TuttoMercatoWeb: è ancora alla 14ª giornata
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 16ª giornata
 - Goal.com: è ancora alla 15ª giornata
 + SportMediaset: 16 squadre
-OK: 16ª giornata, 4 fonti, 0 formazioni ufficiali, 86 indisponibili. Salvato 15/12/2026 20:02.
+OK: 16ª giornata, 5 fonti, 0 formazioni ufficiali, 86 indisponibili. Salvato 16/12/2026 11:46.
