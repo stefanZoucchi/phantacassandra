@@ -1,21 +1,21 @@
-letto corriere: giornata ?, 4 squadre (3s)
-letto fantacalcio: giornata 16, 20 squadre (4s)
-letto tmw: giornata 14, 4 squadre (8s)
-letto gazzetta: giornata 16, 20 squadre (9s)
+letto corriere: giornata ?, 10 squadre (3s)
+letto fantacalcio: giornata 16, 20 squadre (6s)
+letto eurosport: giornata ?, 0 squadre (3s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto eurosport: giornata ?, 0 squadre (5s)
-letto sky: giornata 15, 18 squadre (15s)
-letto goal: giornata 16, 20 squadre (8s)
-letto sosfanta: giornata ?, 20 squadre (18s)
+letto gazzetta: giornata 16, 20 squadre (13s)
+letto tmw: giornata 14, 4 squadre (14s)
+letto sky: giornata 15, 18 squadre (17s)
+letto goal: giornata 16, 20 squadre (9s)
+letto sosfanta: giornata ?, 20 squadre (19s)
 letto spm: giornata 16, 16 squadre (51s)
-Siti letti in 60s
+Siti letti in 65s
 - Sky Sport: è ancora alla 15ª giornata
 + Gazzetta: 20 squadre
-+ Corriere dello Sport: 4 squadre
++ Corriere dello Sport: 10 squadre
 - TuttoMercatoWeb: è ancora alla 14ª giornata
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 16ª giornata
-  Goal.com: nomi non abbinati (2): Genoa:Ellertson, Napoli:Beukema
+  Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
 + SportMediaset: 16 squadre
-OK: 16ª giornata, 6 fonti, 0 formazioni ufficiali, 85 indisponibili. Salvato 16/12/2026 20:02.
+OK: 16ª giornata, 6 fonti, 0 formazioni ufficiali, 85 indisponibili. Salvato 17/12/2026 11:46.
