@@ -1,3 +1,4 @@
 Giornate da controllare: 16
-16ª giornata: nessuna partita nuova
-Storico: 0 partite nuove, 614 giocatori, giornate 9,10,11,12,13,14,15
+  + Frosinone-Lazio
+16ª giornata: 1 partite archiviate (1/10 in totale)
+Storico: 1 partite nuove, 615 giocatori, giornate 9,10,11,12,13,14,15,16
