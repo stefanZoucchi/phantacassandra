@@ -1,23 +1,21 @@
-letto corriere: giornata ?, 20 squadre (3s)
-letto sky: giornata ?, 20 squadre (7s)
-letto sosfanta: giornata ?, 20 squadre (5s)
-letto fantacalcio: giornata 16, 20 squadre (9s)
-letto gazzetta: giornata 16, 20 squadre (14s)
+letto corriere: giornata ?, 20 squadre (4s)
+letto sky: giornata ?, 20 squadre (14s)
+letto fantacalcio: giornata 16, 20 squadre (16s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (13s)
+letto gazzetta: giornata 16, 20 squadre (21s)
+letto tmw: giornata 16, 20 squadre (23s)
 letto goal: giornata 16, 20 squadre (11s)
-letto tmw: giornata 16, 20 squadre (22s)
-letto spm: giornata 16, 20 squadre (42s)
-letto eurosport: giornata 16, 20 squadre (72s)
-Siti letti in 80s
-  Sky Sport: nomi non abbinati (1): Roma:Wesley
+letto spm: giornata 16, 20 squadre (41s)
+Siti letti in 59s
 + Sky Sport: 20 squadre
 + Gazzetta: 20 squadre
 + Corriere dello Sport: 20 squadre
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
-  Eurosport: nomi non abbinati (1): Inter:Lautaro Martinez. All.: Chivu
-+ Eurosport: 20 squadre
+- Eurosport: le partite non corrispondono alla 16ª giornata
   Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
   SportMediaset: nomi non abbinati (3): Bologna:Pobega, Bologna:Ferguson, Bologna:Orsolini
 + SportMediaset: 20 squadre
-OK: 16ª giornata, 9 fonti, 0 formazioni ufficiali, 93 indisponibili. Salvato 18/12/2026 16:39.
+OK: 16ª giornata, 9 fonti, 0 formazioni ufficiali, 93 indisponibili. Salvato 18/12/2026 17:16.
