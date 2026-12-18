@@ -1,21 +1,21 @@
-letto corriere: giornata ?, 20 squadre (3s)
-letto fantacalcio: giornata 16, 20 squadre (5s)
-letto sky: giornata ?, 20 squadre (5s)
+letto corriere: giornata ?, 16 squadre (3s)
+letto sky: giornata ?, 18 squadre (5s)
 letto eurosport: giornata ?, 0 squadre (3s)
-letto tmw: giornata 16, 20 squadre (9s)
-letto gazzetta: giornata 16, 20 squadre (10s)
-letto goal: giornata 16, 20 squadre (7s)
-letto sosfanta: giornata ?, 20 squadre (18s)
-letto spm: giornata 16, 18 squadre (43s)
-Siti letti in 51s
-+ Sky Sport: 20 squadre
-+ Gazzetta: 20 squadre
-+ Corriere dello Sport: 20 squadre
+letto sosfanta: giornata ?, 20 squadre (7s)
+letto fantacalcio: giornata 16, 20 squadre (12s)
+letto gazzetta: giornata 16, 18 squadre (17s)
+letto tmw: giornata 16, 20 squadre (18s)
+letto goal: giornata 16, 20 squadre (14s)
+letto spm: giornata 16, 16 squadre (54s)
+Siti letti in 65s
++ Sky Sport: 17 squadre
++ Gazzetta: 18 squadre
++ Corriere dello Sport: 16 squadre
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 16ª giornata
   Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
   SportMediaset: nomi non abbinati (3): Bologna:Pobega, Bologna:Ferguson, Bologna:Orsolini
-+ SportMediaset: 18 squadre
-OK: 16ª giornata, 9 fonti, 2 formazioni ufficiali, 93 indisponibili. Salvato 18/12/2026 17:46.
++ SportMediaset: 16 squadre
+OK: 16ª giornata, 9 fonti, 4 formazioni ufficiali, 91 indisponibili. Salvato 18/12/2026 20:02.
