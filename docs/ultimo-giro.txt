@@ -1,23 +1,24 @@
-letto corriere: giornata ?, 16 squadre (3s)
-letto fantacalcio: giornata 16, 20 squadre (9s)
-letto sky: giornata ?, 16 squadre (13s)
-letto sosfanta: giornata ?, 20 squadre (12s)
-letto gazzetta: giornata 16, 16 squadre (20s)
-letto goal: giornata 16, 20 squadre (18s)
-letto tmw: giornata 16, 16 squadre (31s)
-letto eurosport: giornata 16, 14 squadre (54s)
-letto spm: giornata 16, 14 squadre (64s)
-Siti letti in 80s
+letto corriere: giornata ?, 14 squadre (3s)
+letto sky: giornata ?, 14 squadre (4s)
+letto fantacalcio: giornata 16, 20 squadre (7s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto gazzetta: giornata 16, 14 squadre (10s)
+letto tmw: giornata 16, 15 squadre (13s)
+letto goal: giornata 16, 20 squadre (7s)
+letto spm: giornata 16, 12 squadre (61s)
+Siti letti in 68s
   Sky Sport: nomi non abbinati (1): Napoli:Rrahmani A.
-+ Sky Sport: 16 squadre
-+ Gazzetta: 16 squadre
++ Sky Sport: 13 squadre
+  Gazzetta: nomi non abbinati (1): Bologna:Alhassane
++ Gazzetta: 14 squadre
   Corriere dello Sport: nomi non abbinati (1): Napoli:Rrahmani
-+ Corriere dello Sport: 16 squadre
++ Corriere dello Sport: 14 squadre
   TuttoMercatoWeb: nomi non abbinati (1): Napoli:De Bruyne
-+ TuttoMercatoWeb: 16 squadre
++ TuttoMercatoWeb: 15 squadre
 + SOS Fanta: 20 squadre
-+ Eurosport: 14 squadre
+- Eurosport: le partite non corrispondono alla 16ª giornata
   Goal.com: nomi non abbinati (1): Genoa:Ellertson
 + Goal.com: 20 squadre
-+ SportMediaset: 14 squadre
-OK: 16ª giornata, 9 fonti, 6 formazioni ufficiali, 93 indisponibili. Salvato 19/12/2026 14:17.
++ SportMediaset: 12 squadre
+OK: 16ª giornata, 9 fonti, 8 formazioni ufficiali, 94 indisponibili. Salvato 19/12/2026 17:16.
