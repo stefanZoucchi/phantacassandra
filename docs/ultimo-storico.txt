@@ -1,8 +1,8 @@
-Nome riabbinato: Rodriguez R. → Rodriguez
-Nome riabbinato: Lamine Fanne → Fanne
 Giornate da controllare: 16
-  + Milan-Como
-  + Roma-Juventus
-  + Sassuolo-Parma
-16ª giornata: 3 partite archiviate (5/10 in totale)
-Storico: 3 partite nuove, 619 giocatori, giornate 9,10,11,12,13,14,15,16
+  + Atalanta-Napoli
+  + Fiorentina-Bologna
+  + Genoa-Udinese
+  + Torino-Cagliari
+  + Venezia-Monza
+16ª giornata: 5 partite archiviate (10/10 in totale)
+Storico: 5 partite nuove, 619 giocatori, giornate 9,10,11,12,13,14,15,16
