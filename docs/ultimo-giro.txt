@@ -2,13 +2,13 @@ letto fantacalcio: giornata 17, 20 squadre (6s)
 letto gazzetta: giornata ?, 0 squadre (9s)
 letto corriere: giornata ?, 0 squadre (9s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto sosfanta: giornata ?, 20 squadre (3s)
-letto tmw: giornata 16, 3 squadre (10s)
-letto eurosport: giornata ?, 0 squadre (2s)
-letto goal: giornata 16, 20 squadre (19s)
-letto sky: giornata 16, 0 squadre (42s)
+letto sosfanta: giornata ?, 20 squadre (4s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto tmw: giornata 16, 3 squadre (15s)
+letto goal: giornata 16, 20 squadre (17s)
+letto sky: giornata 16, 0 squadre (44s)
 letto spm: giornata 16, 0 squadre (99s)
-Siti letti in 109s
+Siti letti in 110s
 - Sky Sport: è ancora alla 16ª giornata
 - Gazzetta: le partite non corrispondono alla 17ª giornata
 - Corriere dello Sport: le partite non corrispondono alla 17ª giornata
@@ -17,4 +17,4 @@ Siti letti in 109s
 - Eurosport: le partite non corrispondono alla 17ª giornata
 - Goal.com: è ancora alla 16ª giornata
 - SportMediaset: è ancora alla 16ª giornata
-OK: 17ª giornata, 2 fonti, 0 formazioni ufficiali, 65 indisponibili. Salvato 22/12/2026 17:47.
+OK: 17ª giornata, 2 fonti, 0 formazioni ufficiali, 65 indisponibili. Salvato 22/12/2026 18:19.
