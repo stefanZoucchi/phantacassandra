@@ -1,8 +1,15 @@
-Giornate da controllare: 16
-  + Atalanta-Napoli
-  + Fiorentina-Bologna
-  + Genoa-Udinese
-  + Torino-Cagliari
-  + Venezia-Monza
-16ª giornata: 5 partite archiviate (10/10 in totale)
-Storico: 5 partite nuove, 619 giocatori, giornate 9,10,11,12,13,14,15,16
+Nome riabbinato: Leonardo Bovio → Bovio
+Nome riabbinato: Luis Hasa → Hasa
+Giornate da controllare: 17
+  bologna-juventus: troppo lento
+  cagliari-genoa: troppo lento
+  como-lecce: troppo lento
+  fiorentina-lazio: troppo lento
+  inter-sassuolo: troppo lento
+  monza-milan: troppo lento
+  parma-napoli: troppo lento
+  roma-frosinone: troppo lento
+  torino-venezia: troppo lento
+  udinese-atalanta: troppo lento
+17ª giornata: 0 partite archiviate (0/10 in totale)
+Storico: 0 partite nuove, 618 giocatori, giornate 9,10,11,12,13,14,15,16
