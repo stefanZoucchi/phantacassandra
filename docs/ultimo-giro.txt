@@ -1,21 +1,20 @@
-letto fantacalcio: giornata 17, 20 squadre (7s)
 letto corriere: giornata ?, 0 squadre (9s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto eurosport: giornata ?, 0 squadre (7s)
-letto gazzetta: giornata 16, 0 squadre (18s)
-letto sosfanta: giornata ?, 20 squadre (19s)
-letto tmw: giornata 16, 3 squadre (26s)
+letto fantacalcio: giornata 17, 20 squadre (13s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (13s)
+letto gazzetta: giornata 16, 0 squadre (23s)
+letto tmw: giornata 16, 3 squadre (27s)
 errore sky: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
-letto goal: giornata 16, 20 squadre (20s)
+letto goal: giornata 16, 20 squadre (22s)
 letto spm: giornata 16, 0 squadre (101s)
-Siti letti in 119s
+Siti letti in 124s
 - Sky Sport: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
 - Gazzetta: è ancora alla 16ª giornata
 - Corriere dello Sport: le partite non corrispondono alla 17ª giornata
 - TuttoMercatoWeb: è ancora alla 16ª giornata
-  SOS Fanta: nomi non abbinati (1): Inter:Dimarco
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 17ª giornata
 - Goal.com: è ancora alla 16ª giornata
 - SportMediaset: è ancora alla 16ª giornata
-OK: 17ª giornata, 2 fonti, 0 formazioni ufficiali, 66 indisponibili. Salvato 23/12/2026 11:47.
+OK: 17ª giornata, 2 fonti, 0 formazioni ufficiali, 66 indisponibili. Salvato 23/12/2026 14:17.
