@@ -1,13 +1,3 @@
 Giornate da controllare: 17
-  bologna-juventus: troppo lento
-  cagliari-genoa: troppo lento
-  como-lecce: troppo lento
-  fiorentina-lazio: troppo lento
-  inter-sassuolo: troppo lento
-  monza-milan: troppo lento
-  parma-napoli: troppo lento
-  roma-frosinone: troppo lento
-  torino-venezia: troppo lento
-  udinese-atalanta: troppo lento
-17ª giornata: 0 partite archiviate (0/10 in totale)
+17ª giornata: nessuna partita nuova
 Storico: 0 partite nuove, 618 giocatori, giornate 9,10,11,12,13,14,15,16
