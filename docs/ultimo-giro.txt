@@ -1,14 +1,14 @@
-letto fantacalcio: giornata 17, 20 squadre (4s)
-letto sosfanta: giornata ?, 20 squadre (4s)
-letto gazzetta: giornata ?, 0 squadre (8s)
+letto fantacalcio: giornata 17, 20 squadre (8s)
+letto gazzetta: giornata ?, 0 squadre (9s)
 letto corriere: giornata ?, 0 squadre (9s)
 sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
-letto eurosport: giornata ?, 0 squadre (3s)
-letto tmw: giornata 16, 3 squadre (15s)
+letto eurosport: giornata ?, 0 squadre (6s)
+letto sosfanta: giornata ?, 20 squadre (14s)
+letto tmw: giornata 16, 3 squadre (25s)
 errore sky: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
 errore goal: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
-letto spm: giornata 17, 20 squadre (41s)
-Siti letti in 50s
+letto spm: giornata 17, 20 squadre (42s)
+Siti letti in 58s
 - Sky Sport: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
 - Gazzetta: le partite non corrispondono alla 17ª giornata
 - Corriere dello Sport: le partite non corrispondono alla 17ª giornata
@@ -16,5 +16,6 @@ Siti letti in 50s
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 17ª giornata
 - Goal.com: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
+  SportMediaset: nomi non abbinati (1): Genoa:Messias
 + SportMediaset: 20 squadre
-OK: 17ª giornata, 4 fonti, 0 formazioni ufficiali, 83 indisponibili. Salvato 29/12/2026 17:46.
+OK: 17ª giornata, 4 fonti, 0 formazioni ufficiali, 84 indisponibili. Salvato 29/12/2026 20:01.
