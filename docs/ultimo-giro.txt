@@ -1,16 +1,16 @@
-letto fantacalcio: giornata 17, 20 squadre (7s)
-letto tmw: giornata 16, 3 squadre (8s)
-letto corriere: giornata ?, 0 squadre (9s)
-letto gazzetta: giornata 17, 20 squadre (9s)
-sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
+letto fantacalcio: giornata 17, 20 squadre (4s)
 letto sosfanta: giornata ?, 20 squadre (3s)
-letto eurosport: giornata ?, 0 squadre (2s)
+letto corriere: giornata ?, 0 squadre (9s)
+sky: pagina diretta senza formazioni (Probabili formazioni Serie A | Sky Sport), provo gli articoli
+letto gazzetta: giornata 17, 20 squadre (11s)
+letto eurosport: giornata ?, 0 squadre (6s)
+letto tmw: giornata 16, 3 squadre (24s)
 errore sky: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
 errore goal: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
-letto spm: giornata 17, 20 squadre (40s)
-Siti letti in 49s
+letto spm: giornata 17, 20 squadre (39s)
+Siti letti in 51s
 - Sky Sport: articoli delle partite non trovati (pagine aperte: "Probabili formazioni Serie A | Sky Sport", "Serie A: ultime notizie 
-  Gazzetta: nomi non abbinati (3): Lazio:Doekhi, Torino:Mandragora, Parma:Almqvist
+  Gazzetta: nomi non abbinati (2): Lazio:Doekhi, Parma:Almqvist
 + Gazzetta: 20 squadre
 - Corriere dello Sport: le partite non corrispondono alla 17ª giornata
 - TuttoMercatoWeb: è ancora alla 16ª giornata
@@ -18,4 +18,4 @@ Siti letti in 49s
 - Eurosport: le partite non corrispondono alla 17ª giornata
 - Goal.com: articolo della giornata non trovato (ultima pagina: "Notizie di calcio, Pagina 5 | Goal.com I")
 + SportMediaset: 20 squadre
-OK: 17ª giornata, 4 fonti, 0 formazioni ufficiali, 77 indisponibili. Salvato 29/12/2026 14:16.
+OK: 17ª giornata, 4 fonti, 0 formazioni ufficiali, 75 indisponibili. Salvato 29/12/2026 17:16.
