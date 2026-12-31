@@ -1,13 +1,13 @@
 letto corriere: giornata ?, 10 squadre (3s)
-letto sky: giornata ?, 20 squadre (6s)
-letto fantacalcio: giornata 17, 20 squadre (6s)
-letto tmw: giornata 17, 20 squadre (11s)
-letto gazzetta: giornata 17, 20 squadre (13s)
-letto goal: giornata 17, 20 squadre (10s)
-letto sosfanta: giornata ?, 20 squadre (19s)
-letto spm: giornata 17, 20 squadre (40s)
-letto eurosport: giornata 17, 20 squadre (56s)
-Siti letti in 63s
+letto sky: giornata ?, 20 squadre (5s)
+letto fantacalcio: giornata 17, 20 squadre (7s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto sosfanta: giornata ?, 20 squadre (7s)
+letto gazzetta: giornata 17, 20 squadre (11s)
+letto tmw: giornata 17, 20 squadre (18s)
+letto goal: giornata 17, 20 squadre (12s)
+letto spm: giornata 17, 20 squadre (41s)
+Siti letti in 50s
 + Sky Sport: 20 squadre
 + Gazzetta: 20 squadre
   Corriere dello Sport: nomi non abbinati (1): Monza:Forson
@@ -16,9 +16,9 @@ Siti letti in 63s
 + TuttoMercatoWeb: 20 squadre
   SOS Fanta: nomi non abbinati (1): Parma:Britschgi
 + SOS Fanta: 20 squadre
-+ Eurosport: 20 squadre
+- Eurosport: le partite non corrispondono alla 17ª giornata
   Goal.com: nomi non abbinati (3): Monza:Koaudio, Inter:Lautaro. All: Chivu, Atalanta:Kristense
 + Goal.com: 20 squadre
   SportMediaset Torino: 10 titolari, scartata
 + SportMediaset: 19 squadre
-OK: 17ª giornata, 9 fonti, 0 formazioni ufficiali, 77 indisponibili. Salvato 31/12/2026 17:16.
+OK: 17ª giornata, 9 fonti, 0 formazioni ufficiali, 77 indisponibili. Salvato 31/12/2026 17:46.
