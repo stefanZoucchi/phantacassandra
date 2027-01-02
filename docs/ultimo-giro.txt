@@ -1,24 +1,23 @@
-letto corriere: giornata ?, 20 squadre (5s)
-letto sky: giornata ?, 18 squadre (9s)
-letto eurosport: giornata ?, 0 squadre (4s)
-letto fantacalcio: giornata 17, 20 squadre (18s)
-letto sosfanta: giornata ?, 20 squadre (13s)
-letto gazzetta: giornata 17, 20 squadre (21s)
-letto tmw: giornata 17, 20 squadre (27s)
-letto goal: giornata 17, 20 squadre (15s)
-letto spm: giornata 17, 18 squadre (46s)
+letto corriere: giornata ?, 18 squadre (3s)
+letto sky: giornata ?, 18 squadre (4s)
+letto eurosport: giornata ?, 0 squadre (3s)
+letto fantacalcio: giornata 17, 20 squadre (8s)
+letto gazzetta: giornata 17, 18 squadre (12s)
+letto goal: giornata 17, 20 squadre (10s)
+letto tmw: giornata 17, 20 squadre (19s)
+letto sosfanta: giornata ?, 20 squadre (19s)
+letto spm: giornata 17, 14 squadre (57s)
 Siti letti in 65s
   Sky Sport: nomi non abbinati (1): Frosinone:Monterisi I.
-+ Sky Sport: 18 squadre
-  Gazzetta: nomi non abbinati (1): Venezia:Sohm
-+ Gazzetta: 20 squadre
-  Corriere dello Sport: nomi non abbinati (2): Frosinone:Monterisi, Monza:Forson
-+ Corriere dello Sport: 20 squadre
++ Sky Sport: 16 squadre
++ Gazzetta: 18 squadre
+  Corriere dello Sport: nomi non abbinati (3): Frosinone:Monterisi, Monza:Forson, Parma:Touré
++ Corriere dello Sport: 18 squadre
   TuttoMercatoWeb: nomi non abbinati (3): Lazio:Doekhi, Lazio:Rovella, Monza:Lucchesi
 + TuttoMercatoWeb: 20 squadre
 + SOS Fanta: 20 squadre
 - Eurosport: le partite non corrispondono alla 17ª giornata
   Goal.com: nomi non abbinati (3): Monza:Koaudio, Inter:Lautaro. All: Chivu, Atalanta:Kristense
 + Goal.com: 20 squadre
-+ SportMediaset: 18 squadre
-OK: 17ª giornata, 9 fonti, 1 formazioni ufficiali, 81 indisponibili. Salvato 02/01/2027 11:46.
++ SportMediaset: 14 squadre
+OK: 17ª giornata, 9 fonti, 6 formazioni ufficiali, 84 indisponibili. Salvato 02/01/2027 14:16.
